@@ -1,0 +1,30 @@
+.container {
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+height: 400px;
+background-color: beige;
+align-items: center;
+flex-wrap: wrap
+
+}
+.item {
+background-color: chocolate;
+color: white;
+padding: 20px;
+margin: 10px;
+border-radius: 10px;
+width: 200px;
+}
+
+.item-1 {
+    flex-grow: 1;
+
+}
+.item-2 {
+    flex-grow: 2;
+    align-self: flex-end;
+}
+.item-3 {
+    flex-grow: 3;
+}
